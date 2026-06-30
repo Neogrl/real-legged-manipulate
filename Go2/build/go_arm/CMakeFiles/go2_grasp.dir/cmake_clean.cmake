@@ -1,0 +1,10 @@
+file(REMOVE_RECURSE
+  "/root/EAI/codes/Go2/devel/lib/go_arm/go2_grasp"
+  "/root/EAI/codes/Go2/devel/lib/go_arm/go2_grasp.pdb"
+  "CMakeFiles/go2_grasp.dir/src/go2_grasp.cpp.o"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/go2_grasp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

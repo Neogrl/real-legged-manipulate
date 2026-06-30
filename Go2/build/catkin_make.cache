@@ -1,0 +1,2 @@
+go2_control:go2_nav:go2_scale:go2_slam:go_arm
+-DCATKIN_DEVEL_PREFIX=/root/EAI/codes/Go2/devel -DCMAKE_INSTALL_PREFIX=/root/EAI/codes/Go2/install -G Unix Makefiles

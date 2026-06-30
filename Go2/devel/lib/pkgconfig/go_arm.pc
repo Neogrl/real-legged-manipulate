@@ -1,0 +1,8 @@
+prefix=/root/EAI/codes/Go2/devel
+
+Name: go_arm
+Description: Description of go_arm
+Version: 0.0.0
+Cflags: -I/root/EAI/codes/Go2/devel/include
+Libs: -L${prefix}/lib 
+Requires: 

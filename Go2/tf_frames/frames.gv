@@ -1,0 +1,21 @@
+digraph G {
+"map" -> "odom"[label="Broadcaster: /amcl\nAverage rate: 56.748 Hz\nMost recent transform: 10.722 ( -0.080 sec old)\nBuffer length: 1.216 sec\n"];
+"odom" -> "base_link"[label="Broadcaster: /isaacsim_go2_274280_1762915471163\nAverage rate: 25.926 Hz\nMost recent transform: 10.642 ( 0.000 sec old)\nBuffer length: 1.080 sec\n"];
+"base_link" -> "lidar"[label="Broadcaster: /isaacsim_go2_274280_1762915471163\nAverage rate: 25.926 Hz\nMost recent transform: 10.642 ( 0.000 sec old)\nBuffer length: 1.080 sec\n"];
+"base_link" -> "imu_link"[label="Broadcaster: /isaacsim_go2_274280_1762915471163\nAverage rate: 25.926 Hz\nMost recent transform: 10.642 ( 0.000 sec old)\nBuffer length: 1.080 sec\n"];
+"base_link" -> "front_camera"[label="Broadcaster: /isaacsim_go2_274280_1762915471163\nAverage rate: 25.926 Hz\nMost recent transform: 10.642 ( 0.000 sec old)\nBuffer length: 1.080 sec\n"];
+"Link6" -> "wrist_camera"[label="Broadcaster: /isaacsim_go2_274280_1762915471163\nAverage rate: 25.926 Hz\nMost recent transform: 10.642 ( 0.000 sec old)\nBuffer length: 1.080 sec\n"];
+"world" -> "wristCamera"[label="Broadcaster: /OmniIsaacRosBridge\nAverage rate: 50.943 Hz\nMost recent transform: 10.642 ( 0.000 sec old)\nBuffer length: 1.060 sec\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 10.642"[ shape=plaintext ] ;
+ }->"map";
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 10.642"[ shape=plaintext ] ;
+ }->"Link6";
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 10.642"[ shape=plaintext ] ;
+ }->"world";
+}
